@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Adhi1029/Leetcode-Problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Adhi1029/Leetcode-Problems/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Adhi1029/Leetcode-Problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/Adhi1029/Leetcode-Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -892,6 +893,7 @@ A collection of LeetCode questions to ace the coding interview
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/Adhi1029/Leetcode-Problems/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3643-flip-square-submatrix-vertically](https://github.com/Adhi1029/Leetcode-Problems/tree/master/3643-flip-square-submatrix-vertically) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/Adhi1029/Leetcode-Problems/tree/master/3775-reverse-words-with-same-vowel-count) |
+| [3983-subsequence-after-one-replacement](https://github.com/Adhi1029/Leetcode-Problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
