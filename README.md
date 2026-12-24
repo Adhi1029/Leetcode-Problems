@@ -1085,6 +1085,7 @@ A collection of LeetCode questions to ace the coding interview
 | [0067-add-binary](https://github.com/Adhi1029/Leetcode-Problems/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Adhi1029/Leetcode-Problems/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/Adhi1029/Leetcode-Problems/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Adhi1029/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 | [0335-self-crossing](https://github.com/Adhi1029/Leetcode-Problems/tree/master/0335-self-crossing) |
 | [0396-rotate-function](https://github.com/Adhi1029/Leetcode-Problems/tree/master/0396-rotate-function) |
 | [0398-random-pick-index](https://github.com/Adhi1029/Leetcode-Problems/tree/master/0398-random-pick-index) |
@@ -1358,6 +1359,7 @@ A collection of LeetCode questions to ace the coding interview
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Adhi1029/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 | [3577-count-the-number-of-computer-unlocking-permutations](https://github.com/Adhi1029/Leetcode-Problems/tree/master/3577-count-the-number-of-computer-unlocking-permutations) |
 ## Combinatorics
 |  |
